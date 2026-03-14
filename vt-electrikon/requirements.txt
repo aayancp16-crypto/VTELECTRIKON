@@ -1,0 +1,4 @@
+flask
+gunicorn app:app
+razorpay
+
